@@ -76,4 +76,4 @@ if __name__ == "__main__":
     print(f"Total Tests Failed: {tests_failed}")
     print("==================================================")
     if tests_failed > 0:
-        sys.exit(1) # Stops Jenkins builds automatically if QA fails
+        sys.exit(1) 
